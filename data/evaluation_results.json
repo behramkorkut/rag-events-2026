@@ -1,0 +1,285 @@
+{
+  "timestamp": "2026-04-04T00:15:11.266603",
+  "basic_metrics": {
+    "total_questions": 30,
+    "avg_response_length": 1549,
+    "error_rate": 0.0,
+    "empty_rate": 0.0,
+    "avg_docs_retrieved": 7.8,
+    "avg_top_similarity": 0.771,
+    "query_rewrite_rate": 0.467
+  },
+  "ragas_metrics": {},
+  "details": [
+    {
+      "question": "Quels concerts de jazz sont prévus à Bordeaux ?",
+      "category": "music_specific_city",
+      "answer": "Oh, quelle belle question ! Bordeaux regorge de pépites musicales, et voici les concerts de jazz à venir qui devraient te faire vibrer :\n\n---\n\n**1. \"Jazz Hot Club\" Nola District Brass Band**\n📍 **Lieu** : Thélonious Café Live Club, 18 rue Bourbon, Bordeaux\n📅 **Date** : **Jeudi 17 avril 2025** (à venir)\n🎟 **Tarif** : 9€\n🎶 **Description** : Une fanfare jazz & funk New Orleans explosive, avec des cuivres vibrants et des grooves contagieux ! Un vrai voyage musical.\n🔗 [En savoir plus](https://openagenda.com/ville-de-bordeaux/events/jazz-hot-club-nola-district-brass-band-3682909)\n\n---\n\n**2. \"Jazz Hot Club\" Denis Girault Swing Quartet + After Rétro Club**\n📍 **Lieu** : Thélonious Café Live Club, 18 rue Bourbon, Bordeaux\n📅 **Date** : **Samedi 3 mai 2025** (à venir)\n🎟 **Tarif** : 10€\n🎶 **Description** : Un concert swing énergique avec Denis Girault et son quartet, suivi d’un after en club avec la SuperSetList de BEN pour danser jusqu’au bout de la nuit !\n🔗 [En savoir plus](https://openagenda.com/ville-de-bordeaux/events/jazz-hot-club-denis-girault-swing-quartet-after-retro-club)\n\n---\n\n**3. CONCERT JAZZ Grappelli my love - Trio Jazz David.Abeijon / Eddie.Dhaini / Aurélien.Gody**\n📍 **Lieu** : Bordeaux (lieu précis non précisé dans l'événement)\n📅 **Date** : **Samedi 15 novembre 2025** (à venir)\n🎟 **Tarifs** :\n- Adhérents : 20€\n- Réduit (-18 ans / Étudiants / Demandeur d'emploi / Carte d'invalidité) : 15€\n🎶 **Description** : Un hommage au légendaire Stéphane Grappelli, avec un trio jazz virtuose pour une soirée inoubliable.\n🔗 [En savoir plus](https://openagenda.com/ville-de-bordeaux/events/concert-jazz-grappelli-my-love-trio-jazz-davidabeijon-eddiedhaini-aureliengody)\n\n---\n\n💡 **Petit conseil** : Si tu aimes le jazz, le Thélonious Café Live Club semble être une adresse incontournable à Bordeaux ! Et pour Grappelli my love, pense à vérifier si tu es adhérent pour profiter du tarif réduit. 😊\n\nTu veux des infos sur un événement en particulier ?",
+      "ground_truth": "Des concerts de jazz au Thélonious Café Live Club à Bordeaux",
+      "num_docs": 8,
+      "top_score": 0.80078703,
+      "retry_count": 0
+    },
+    {
+      "question": "Y a-t-il des expositions pour enfants en Bretagne ?",
+      "category": "kids_region",
+      "answer": "Avec plaisir ! Voici les expositions adaptées aux enfants en Bretagne selon les événements disponibles :\n\n---\n\n### **1. Visite guidée à petits pas : l'architecture expliquée aux enfants**\n📍 **Lieu** : Musée de Préhistoire de Carnac, Place Christian BONNET, 56340 Carnac\n📅 **Dates** : 20 et 21 septembre 2025\n🎟 **Conditions** : **Gratuit**\n👶 **Public** : Enfants (avec livret-jeu ludique)\n🔗 [En savoir plus](https://openagenda.com/culture/events/visite-guidee-a-petits-pas-larchitecture-expliquee-aux-enfants)\n\n---\n\n### **2. Festival OFF : des contes en avant-première**\n📍 **Lieu** : Plusieurs lieux à Rennes (ex : Ferme de la Harpe, librairies)\n📅 **Dates** : 25 avril → 6 mai 2025\n🎟 **Conditions** : **Gratuit**\n👶 **Public** : Enfants (3-10 ans, selon les ateliers)\n🔗 [Programmation détaillée](https://openagenda.com/fete-de-la-bretagne-2025/events/bretagne-autour-du-monde)\n\n---\n*Astuce* : Le **Festival OFF** propose des formats courts et interactifs, parfaits pour capter l’attention des plus jeunes ! 😊\n\nSi tu cherches d’autres activités culturelles pour enfants, n’hésite pas à demander !",
+      "ground_truth": "Expositions et activités pour enfants dans des villes bretonnes",
+      "num_docs": 8,
+      "top_score": 0.7679854,
+      "retry_count": 0
+    },
+    {
+      "question": "Quels festivals de musique ont lieu en Occitanie cet été ?",
+      "category": "festival_region",
+      "answer": "🎶 **Voici les festivals et événements musicaux en Occitanie cet été 2025 !** 🌞\n\n---\n\n### **1. Montauban Villebourbon en musique !** *(Fête de la Musique)*\n📍 **Lieu** : Place Lalaque, 82000 Montauban (Tarn-et-Garonne)\n📅 **Date** : **Samedi 21 juin 2025** à partir de **18h00**\n🎟 **Conditions** : **Entrée libre et gratuite**\n🎸 **Au programme** : BOOM BOOM BRASS BAND et d’autres groupes locaux pour une soirée musicale festive !\n\n🔗 [Plus d’infos](https://openagenda.com/culture/events/montauban-villebourbon-fete-de-la-musique)\n\n---\n\n### **2. Les Jeudis de l’Été** *(Soirées guinguettes)*\n📍 **Lieu** : Médiathèque Léon Eeckhoutte, 1 rue Saint-Jean, 31340 Villemur-sur-Tarn (Haute-Garonne)\n📅 **Dates** :\n- **Jeudi 26 juin 2025** (19h30) – *Les cordes aux doigts* (chanson française)\n- **Jeudi 3 juillet 2025** – *École de Musique de Villemur* (folk)\n- **Jeudi 10 juillet 2025** – *Rock en stock* (rock)\n- **Jeudi 17 juillet 2025** – *Bubble Gum* (pop, rock, blues)\n- **Jeudi 24 juillet 2025** – *Les cousins Lafleur* (musique tzigane)\n- **Jeudi 31 juillet 2025** – *Rock Station* (rock)\n- **Jeudi 7 août 2025** – *Mam’Zelle* (rock)\n- **Jeudi 14 août 2025** – *2 Times* (duo acoustique vintage pop)\n- **Jeudi 21 août 2025** – *Banda Machuka* (cumbia toulousaine)\n\n🎟 **Conditions** : **Entrée gratuite** (repli sous la Halle Brusson en cas d’intempéries)\n🍽 **Buvette et restauration** sur place !\n\n🔗 [Programmation complète](https://openagenda.com/valaigo-agenda/events/les-jeudis-de-lete-cest-reparti)\n\n---\n\n### **3. Concert \"LanguedocNRoll\"** *(Pop-variétés)*\n📍 **Lieu** : Maison du Peuple, Place Danièle Casanova, 30100 Alès (Gard)\n📅 **Date** : **Lundi 11 août 2025** à **20h00**\n🎟 **Conditions** : **Entrée gratuite**\n\n🔗 [Plus d’infos](https://openagenda.com/ales-agglomeration/events/concert-languedocnroll)\n\n---\n\n### **4. Solo de blues-rock avec le Barda** *(Fête de la Musique)*\n📍 **Lieu** : Médiathèque Louis Aragon, 31 rue André Fourcade, 65000 Tarbes (Hautes-Pyrénées)\n📅 **Date** : **Samedi 21 juin 2025** à **17h30**\n🎟 **Conditions** : **Entrée libre**\n\n🔗 [Plus d’infos](https://openagenda.com/culture/events/solo-de-blues-rock-avec-le-barda)\n\n---\n\n### **5. Concert \"Les mercredis à Vauban\"** *(Électro Pop Jazz)*\n📍 **Lieu** : Cour du Fort Vauban, Boulevard Vauban, 30100 Alès (Gard)\n📅 **Date** : **Mercredi 9 juillet 2025** à **20h30**\n🎟 **Conditions** : **Gratuit** (500 places disponibles, repli possible à l’Espace Alès-Cazot en cas d’intempéries)\n\n🔗 [Plus d’infos](https://openagenda.com/ales-agglomeration/events/concert-les-mercredis-a-vauban-8720526)\n\n---\n💡 **Conseil** : Profitez de ces événements en plein air pour des soirées musicales conviviales sous le soleil d’Occitanie !",
+      "ground_truth": "Festivals et événements musicaux en Occitanie",
+      "num_docs": 8,
+      "top_score": 0.7548404,
+      "retry_count": 1
+    },
+    {
+      "question": "Je cherche des ateliers créatifs à Paris",
+      "category": "workshop_city",
+      "answer": "Voici une sélection d'ateliers créatifs à Paris qui pourraient vous intéresser :\n\n---\n\n### **1. Ateliers créatifs**\n📍 **Lieu** : Village Reille, 11 impasse Reille, 75014 Paris\n📅 **Date** : **Samedi 30 août 2025, 13h00**\n🎨 **Description** : Découvrez une série d’ateliers ludiques comme le cyanotype, les pochoirs végétaux, les tissages nature ou la fabrication de dream catchers. Une belle façon de renouer avec la nature tout en cultivant son imagination.\n👥 **Public** : Tous âges (jusqu’à 99 ans)\n♿ **Conditions** : Accès PMR\n🔗 **Lien** : [En savoir plus](https://openagenda.com/jardins-ouverts-2025/events/ateliers-creatifs-9958536)\n\n---\n\n### **2. Création de petits tableaux-collages artistiques**\n📍 **Lieu** : Cité des sciences et de l’Industrie, 30 avenue Corentin Cariou, 75019 Paris\n📅 **Dates** : **Du 3 au 17 mars 2026** (à confirmer selon les années)\n🎨 **Description** : Créez votre propre tableau en assemblant des papiers et matériaux de récupération. Un atelier DIY et upcycling pour ados et adultes.\n👥 **Public** : À partir de 12 ans\n💰 **Conditions** : **Gratuit et sans réservation**\n🔗 **Lien** : [En savoir plus](https://openagenda.com/echosciences/events/creation-de-petits-tableaux-collages-artistiques)\n\n---\n### **3. Atelier de mosaïque par Joëlle Fayad Geagea**\n📍 **Lieu** : Institut du monde arabe, 1 Rue des Fossés Saint-Bernard, 75005 Paris\n📅 **Date** : **Samedi 20 septembre 2025, 11h30 ou 15h30**\n🎨 **Description** : Découvrez l’art de la mosaïque en famille, en écho à l’exposition *\"Trésors sauvés de Gaza\"*. Un atelier pour manipuler des fragments colorés et créer un motif unique.\n👥 **Public** : Dès 8 ans\n🔗 **Lien** : [En savoir plus](https://openagenda.com/culture/events/atelier-de-mosaique-par-joelle-fayad-geagea)\n\n---\nSi aucun de ces ateliers ne correspond à vos attentes, n’hésitez pas à préciser votre recherche ! 😊",
+      "ground_truth": "Ateliers créatifs et artistiques à Paris",
+      "num_docs": 8,
+      "top_score": 0.79647666,
+      "retry_count": 1
+    },
+    {
+      "question": "Quels spectacles de théâtre peut-on voir à Lyon ?",
+      "category": "theater_city",
+      "answer": "D'après les événements disponibles dans le contexte, voici les spectacles ou visites théâtrales à Lyon :\n\n---\n\n**Visite des Célestins, Théâtre de Lyon**\n📍 **Lieu** : Les Célestins, Théâtre de Lyon, 4 Rue Charles Dullin, 69002 Lyon\n📅 **Date** : **Dimanche 21 septembre 2025** (déjà passé par rapport au 03/04/2026)\n⏰ **Horaires** : 09h30 - 12h30\n🎭 **Description** : Découvrez le théâtre et son architecture emblématique, avec la Grande salle à l'italienne rouge et or, la Célestine, le foyer du public et les dessous de scène.\n🔹 **Conditions** : Accès libre sans réservation.\n🔗 [En savoir plus](https://openagenda.com/culture/events/visite-des-celestins-theatre-de-lyon)\n\n---\n\n**A la découverte de l'Opéra de Lyon**\n📍 **Lieu** : Opéra de Lyon, 1 place de la Comédie, 69001 Lyon\n📅 **Date** : **Dimanche 21 septembre 2025** (déjà passé par rapport au 03/04/2026)\n⏰ **Horaires** : 12h30\n🎭 **Description** : Parcours commenté pour explorer l’histoire du bâtiment, son architecture moderne de Jean Nouvel et les espaces techniques d’une maison d’opéra.\n🔹 **Conditions** : Gratuit, sur réservation par créneaux horaires.\n🔗 [En savoir plus](https://openagenda.com/culture/events/a-la-decouverte-de-lopera-de-lyon-2971179)\n\n---\nMalheureusement, aucun spectacle de théâtre *en représentation* n'est mentionné dans les événements disponibles pour Lyon. Les deux propositions ci-dessus sont des **visites guidées** de lieux emblématiques du théâtre et de l’opéra.\n\nSi vous cherchez des spectacles en cours, je vous conseille de consulter les programmes des théâtres lyonnais comme le **Théâtre des Célestins**, l’**Opéra de Lyon** ou le **Théâtre National Populaire (TNP)** pour des représentations actuelles.\n\nBonne exploration culturelle à Lyon ! 🎭✨",
+      "ground_truth": "Spectacles et pièces de théâtre à Lyon",
+      "num_docs": 8,
+      "top_score": 0.7424697,
+      "retry_count": 1
+    },
+    {
+      "question": "Que faire à Nantes ce mois-ci ?",
+      "category": "general_city",
+      "answer": "Voici une sélection d'événements à Nantes pour le mois d'**avril 2026** (date du jour : 03/04/2026) :\n\n😊 **Aucun événement prévu ce mois-ci** dans les sources disponibles. Les prochains rendez-vous culturels à Nantes auront lieu à partir de **juin 2025** (comme le *Mois des pratiques artistiques en amateur*).\n\nSi tu cherches des idées pour avril, je te conseille de consulter les sites des musées nantais (comme le **Musée d'arts de Nantes**) ou les agendas culturels locaux pour des expositions temporaires ou des événements spontanés !\n\nN’hésite pas à revenir vers moi pour d’autres dates ou des suggestions alternatives. 😊",
+      "ground_truth": "Événements culturels divers à Nantes",
+      "num_docs": 8,
+      "top_score": 0.7765944,
+      "retry_count": 1
+    },
+    {
+      "question": "Événements culturels en Normandie",
+      "category": "general_region",
+      "answer": "Voici une sélection d'événements culturels passionnants en Normandie pour vous inspirer :\n\n---\n\n🎭 **Spectacle : Abbaye Tour Premium**\n📍 **Lieu** : Abbaye de Graville, Le Havre (Seine-Maritime)\n📅 **Date** : Dimanche 21 septembre 2025 à 13h30\n🎟 **Conditions** : Durée 1h, 25 personnes max., réservation à partir du 1er septembre\n🔗 [En savoir plus](https://openagenda.com/culture/events/abbaye-tour-premium)\n\n---\n\n🎮 **Démonstration : Jeux anciens en bois**\n📍 **Lieu** : Château de Martainville - Musée des Traditions et Arts normands, Martainville-Épreville (Seine-Maritime)\n📅 **Date** : Dimanche 8 juin 2025 à 14h00\n🔗 [En savoir plus](https://openagenda.com/rdvj-2025-normandie/events/jeux-anciens-en-bois-1632399)\n\n---\n\n💻 **Atelier : Déclics - Rendez-vous numériques individuels**\n📍 **Lieu** : Bibliothèque de la Grand'Mare, Rouen (Seine-Maritime)\n📅 **Date** : Samedi 20 juin 2025 à 15h45\n🎟 **Conditions** : Gratuit, sur inscription\n🔗 [En savoir plus](https://openagenda.com/rouen-bibliotheques/events/declics-rendez-vous-numeriques-individuels-8415940)\n\n---\n\n🏴‍☠️ **Atelier : Escape Game \"Le Trésor du Corsaire Normand\"**\n📍 **Lieu** : Musée maritime, fluvial et portuaire, Rouen (Seine-Maritime)\n📅 **Dates** : 19 - 21 septembre 2025\n🎟 **Conditions** : Durée 1h30, 7€ (plus de 10 ans), 10€ (plus de 16 ans)\n🔗 [En savoir plus](https://openagenda.com/culture/events/escape-game-le-tresor-du-corsaire-normand-6816156)\n\n---\n\n🎬 **Projection : Ciné-concert**\n📍 **Lieu** : MuMa, Le Havre (Seine-Maritime)\n📅 **Date** : Vendredi 19 septembre 2025 à 20h30\n🎟 **Conditions** : Durée 1h\n🔗 [En savoir plus](https://openagenda.com/culture/events/cine-concert-3688891)\n\n---\n\n🏛 **Exposition : Les Collégiens à l'œuvre**\n📍 **Lieu** : Musée Eugène Boudin, Honfleur (Calvados)\n📅 **Date** : Samedi 23 mai 2025 à 18h00\n🔗 [En savoir plus](https://openagenda.com/culture/events/les-collegiens-a-loeuvre)\n\n---\n\n🎤 **Atelier pour les ados : Le Quiz de Minuit !**\n📍 **Lieu** : Les Pêcheries, musée de Fécamp (Seine-Maritime)\n📅 **Date** : Dimanche 18 mai 2025 à minuit\n🔗 [En savoir plus](https://openagenda.com/ndm-2025-normandie/events/le-quiz-de-minuit)\n\n---\nN'hésitez pas à cliquer sur les liens pour plus de détails et pour réserver vos places ! 😊",
+      "ground_truth": "Événements culturels dans la région Normandie",
+      "num_docs": 8,
+      "top_score": 0.79187286,
+      "retry_count": 1
+    },
+    {
+      "question": "Y a-t-il des concerts à Toulouse ?",
+      "category": "music_city",
+      "answer": "Oh, que oui ! Voici les concerts à Toulouse qui correspondent à ta demande :\n\n---\n\n**🎵 Concert \"Orchestres des Élèves en Horaires Aménagés\"**\n📍 **Lieu** : Auditorium Saint-Pierre des Cuisines, 12 place Saint-Pierre, 31000 Toulouse\n📅 **Date** : **Samedi 4 avril 2026 à 17h00**\n🎟 **Conditions** : Sur réservation (lien : [billetterie.festik.net](https://billetterie.festik.net/crrtoulouse/))\n⚠️ **À noter** : Même si le concert affiche complet, des places pourraient se libérer sur place. Pense à te présenter tôt !\n\n---\n\n**🎻 Concert \"Cordes\" avec Lucile Duran et Nathalie Pons**\n📍 **Lieu** : Espace Varèse, 17 rue Larrey, 31000 Toulouse\n📅 **Date** : **Jeudi 16 avril 2026 à 19h00**\n🎟 **Conditions** : Accès libre (dans la limite des places disponibles)\n\n---\n\nSi tu cherches d'autres styles ou des événements plus spécifiques, n'hésite pas à me le dire ! 😊🎶",
+      "ground_truth": "Concerts et événements musicaux à Toulouse",
+      "num_docs": 8,
+      "top_score": 0.79244155,
+      "retry_count": 0
+    },
+    {
+      "question": "Activités familiales en Pays de la Loire",
+      "category": "family_region",
+      "answer": "Voici une sélection d’activités familiales en **Pays de la Loire** pour profiter en famille :\n\n---\n\n### 🎉 **Jeux collectifs : tir à la corde, course en sac et jeux en bois**\n📍 **Lieu** : Jardin des Prés Salés, 18 rue des Nondales, Pornic (Loire-Atlantique)\n📅 **Dates** : **7 et 8 juin 2025**\n🎟 **Conditions** : **Gratuit**\n👨‍👩‍👧‍👦 **Public** : Tous âges\n🔗 **Lien** : [En savoir plus](https://openagenda.com/rdvj-2025-pays-de-la-loire/events/jeux-collectif-tir-a-la-corde-et-course-en-sac-et-jeux-en-bois-dans-le-jardin)\n\n---\n\n### 🎬 **Atelier cinéma et images animées - En famille**\n📍 **Lieu** : Archives Départementales, 6 Rue de Bouillé, Nantes (Loire-Atlantique)\n📅 **Date** : **Mardi 14 avril 2025, 14h30**\n🎟 **Conditions** : **Sur inscription** (à partir de 7 ans)\n👨‍👩‍👧‍👦 **Public** : Enfants dès 7 ans accompagnés d’un adulte\n🔗 **Lien** : [En savoir plus](https://openagenda.com/nantesmetropole/events/atelier-cinema-et-images-animees-en-famille)\n\n---\n\n### 🌿 **Balade en famille à Bellevue**\n📍 **Lieu** : Square des Rossignols, Rue de l'Adour, Nantes (Loire-Atlantique)\n📅 **Date** : **Mercredi 25 mars 2025, 15h00** *(déjà passé)*\n🎟 **Conditions** : **Gratuit**\n👨‍👩‍👧‍👦 **Public** : À partir de 6 ans\n🔗 **Lien** : [En savoir plus](https://openagenda.com/nantesmetropole/events/balade-en-familles)\n\n---\n\n### 🌱 **Animations familiales pour la nature**\n📍 **Lieu** : 3 rue de l'Aveyron, Nantes (Loire-Atlantique)\n📅 **Date** : **Mercredi 18 juin 2025, 15h00**\n🎟 **Conditions** : **Gratuit**\n👨‍👩‍👧‍👦 **Public** : À partir de 4 ans\n🔗 **Lien** : [En savoir plus](https://openagenda.com/nantesmetropole/events/animations-familiales-pour-la-nature)\n\n---\n\n### 🥚 **Chasse aux œufs revisitée**\n📍 **Lieu** : Archives départementales de Maine-et-Loire, 106 rue de Frémur, Angers (Maine-et-Loire)\n📅 **Date** : **Vendredi 11 avril 2025, 14h00**\n🎟 **Conditions** : **Gratuit, sur réservation** (à partir de 4 ans)\n🔗 **Lien** : [En savoir plus](https://openagenda.com/archives-departementales-de-maine-et-loire/events/chasse-aux-oeufs-revisitee)\n\n---\n### 🎪 **Anime ton quartier Ile de Nantes**\n📍 **Lieu** : Place de la Basse Mare, Nantes (Loire-Atlantique)\n📅 **Date** : **Mardi 14 avril 2025, 14h00**\n🎟 **Conditions** : **Gratuit**\n👨‍👩‍👧‍👦 **Public** : Tous âges\n🔗 **Lien** : [En savoir plus](https://openagenda.com/nantesmetropole/events/anime-ton-quartier-ile-de-nantes-2514442)\n\n---\n💡 **Conseil** : Certains événements nécessitent une réservation, alors n’hésitez pas à vérifier les liens pour plus d’informations ! 😊\n\nSi vous cherchez une activité en particulier, dites-le-moi, je peux affiner la recherche !",
+      "ground_truth": "Activités pour familles dans la région Pays de la Loire",
+      "num_docs": 8,
+      "top_score": 0.7575203,
+      "retry_count": 0
+    },
+    {
+      "question": "Spectacles à Marseille ou Aix-en-Provence",
+      "category": "theater_multi_city",
+      "answer": "Voici une sélection d'événements musicaux et culturels à Marseille et Aix-en-Provence qui pourraient vous intéresser :\n\n---\n\n**🎶 Pauses musicales - Polyphonies du monde**\n**Lieu** : Muséum d'histoire naturelle de Marseille, boulevard Philippon 13004 Marseille\n**Date** : Samedi 17 mai 2025, 19h30\n**Description** : Un voyage musical à travers les polyphonies traditionnelles et savantes, de la Bulgarie à l'Afrique du Sud, en passant par le Madrigal italien. Avec l'ensemble Vocal EV’AMU d’Aix-Marseille Université et Baéelika de la Maison du Chant à Marseille.\n**Conditions** : Accès libre (réservation conseillée)\n🔗 [En savoir plus](https://openagenda.com/ndm-2025-provence-alpes-cote-dazur/events/pauses-musicales-3833213)\n\n---\n\n**🎭 Mélodies et mystères des hauts lieux de la musique**\n**Lieu** : Centre Cormier, 35 rue Edmond Rostand 13006 Marseille\n**Date** : Samedi 20 septembre 2025, 17h00\n**Description** : Découvrez les temples de la musique (Opéra de Paris, Opéra de Marseille, Alcazar, Odéon…) à travers une exploration architecturale et musicale. Avec Marc Filograsso (ténor), André Gabriel (musicien) et Danielle Sainte-Croix (pianiste).\n**Conditions** :\n- Tarif normal : 15 €\n- Étudiants et chômeurs : 12 €\n🔗 [En savoir plus](https://openagenda.com/culture/events/melodies-et-mysteres-des-lieux-de-musique)\n\n---\n\nSi vous cherchez d'autres types de spectacles (théâtre, danse, etc.), n'hésitez pas à préciser votre demande ! 😊",
+      "ground_truth": "Spectacles en Provence-Alpes-Côte d'Azur",
+      "num_docs": 8,
+      "top_score": 0.76381266,
+      "retry_count": 0
+    },
+    {
+      "question": "What cultural events are happening in Paris?",
+      "category": "en_general",
+      "answer": "Here are some exciting cultural events happening in Paris that you might enjoy!\n\n---\n\n### **1. COURT-CIRCUIT Yokai Matsuri**\n📍 **Musée Guimet**, 6 Place d'Iéna, 75116 Paris\n📅 **Saturday, February 7, 2026, at 19:30**\n🎭 **Description:** Immerse yourself in the world of Yokai through two contemporary musical works blending theater and choreographic performance, inspired by the *Manga, tout un art!* exhibition at the Musée Guimet.\n🎟 **Free entry? Check the link for details!**\n🔗 [More info](https://openagenda.com/culture/events/yokai-matsuri)\n\n---\n\n### **2. Plongez dans les profondeurs fascinantes du Musée des Égouts de Paris!**\n📍 **Musée des Égouts de Paris**, Esplanade Habib Bourguiba, 75007 Paris\n📅 **Sunday, November 23, 2025, from 10:00**\n💡 **Description:** Discover the secrets of Paris’s 150-year-old underground sewer network in this fascinating and free visit! Perfect for history and engineering lovers.\n🎟 **Free entry!**\n🔗 [More info](https://openagenda.com/eteculturel/events/plongez-dans-les-profondeurs-fascinantes-du-musee-des-egouts-de-paris)\n\n---\n\n### **3. Performance artistique - Sous les étoiles des griots**\n📍 **Musée du Quai Branly - Jacques Chirac**, 37 Quai Branly, 75007 Paris\n📅 **Saturday, May 17, 2025, at 19:00**\n🌍 **Description:** Experience West African Mandingue culture through a musical storytelling session with griots on the museum’s rooftop terrace. A unique blend of tradition and modernity!\n🎟 **Free entry? Check the link!**\n🔗 [More info](https://openagenda.com/ndm-2025-ile-de-france/events/performance-sous-les-etoiles-des-griots)\n\n---",
+      "ground_truth": "Cultural events in Paris, Île-de-France",
+      "num_docs": 8,
+      "top_score": 0.7752777,
+      "retry_count": 1
+    },
+    {
+      "question": "Are there any free outdoor festivals in France?",
+      "category": "en_free_outdoor",
+      "answer": "Hello! 😊 Here are some **free outdoor festivals** happening in France that you might enjoy:\n\n---\n\n### **1. Festival des Jardins**\n📍 **Location:** Les Jardins de la Source, 6 rue de la fontaine, 17260 Gémozac, Nouvelle-Aquitaine\n📅 **Date:** Saturday, July 19, 2025, from 2:00 PM\n🎟️ **Conditions:**\n- **Full price:** €15\n- **Reduced price:** €10\n- **Ages 3-12:** €5\n🔗 [More info](https://openagenda.com/eteculturel/events/festival-des-jardins-festival-culturel)\n\n---\n\n### **2. Les propriétés de l’air qui nous entoure**\n📍 **Location:** Cité des sciences et de l'Industrie, 30 avenue Corentin Cariou, 75019 Paris, Île-de-France\n📅 **Date:** October 4-5, 2025\n🎟️ **Conditions:** **Free** (for ages 6+)\n🔗 [More info](https://openagenda.com/echosciences/events/les-proprietes-de-lair-qui-nous-entoure-5359854)\n\n---\n\n### **3. Un Air de Fête#5**\n📍 **Location:** Halles de la Pousterle, 30150 Roquemaure, Occitanie\n📅 **Date:** Saturday, May 30, 2025, from 10:00 AM\n🎟️ **Conditions:** **Free** (family-friendly, local producers, biodiversity focus)\n🔗 [More info](https://openagenda.com/maiavelo/events/un-air-de-fete5)\n\n---\n\n### **4. FESTIVAL Champs Libres**\n📍 **Location:** 28410 Abondant, Centre-Val de Loire\n📅 **Date:** May 14-17, 2025 (Ascension weekend)\n🎟️ **Conditions:** **Free** (27 shows across 6 towns!)\n🔗 [More info](https://openagenda.com/agglo-du-pays-de-dreux/events/festival-champs-libres-6760688)\n\n---",
+      "ground_truth": "Free outdoor events and festivals across France",
+      "num_docs": 8,
+      "top_score": 0.74843144,
+      "retry_count": 0
+    },
+    {
+      "question": "Family-friendly museums in Île-de-France",
+      "category": "en_family_museum",
+      "answer": "Voici une sélection d'événements **famille** dans les musées et lieux culturels d'Île-de-France, parfaits pour partager un bon moment en famille :\n\n---\n\n### 🎭 **Visite en famille !**\n**Lieu** : Chaillot - Théâtre national de la Danse, 1 place du Trocadéro, 75116 Paris\n**Date** : **Samedi 20 septembre 2025** (à 15h ou 16h)\n**Conditions** :\n- Visite commentée pour découvrir l’histoire du théâtre, les costumes, les coulisses et des anecdotes fun !\n- **Gratuit** (dans la limite des places disponibles).\n- **Réservation obligatoire** sur [théâtre-chaillot.fr](https://theatre-chaillot.fr).\n\n---\n\n### 🌿 **Rendez-vous aux jardins : Visite des jardins en famille**\n**Lieu** : Jardin du musée Bourdelle, 16-18 rue Antoine Bourdelle, 75015 Paris\n**Date** : **Samedi 7 juin 2025** (à 10h30, 14h ou 16h)\n**Conditions** :\n- **Gratuit** (sur réservation à partir du 19 mai).\n- **Public** : Enfants à partir de 7 ans (parfait pour les familles !).\n- **Activités** : Découverte des sculptures mythologiques et balade artistique dans les jardins.\n- **Réservation** par e-mail : [bourdelle.reservations@paris.fr](mailto:bourdelle.reservations@paris.fr).\n\n---\n💡 **Conseil** : Ces deux événements sont **passés** par rapport à aujourd’hui (03/04/2026), mais ils pourraient être reconduits en 2026 ! Je te conseille de surveiller les programmes des musées et théâtres parisiens pour des visites similaires.\n\nSi tu cherches d’autres idées, n’hésite pas à préciser tes dates ou centres d’intérêt (art, science, histoire…) ! 😊",
+      "ground_truth": "Museum visits and family activities in Île-de-France",
+      "num_docs": 8,
+      "top_score": 0.75833374,
+      "retry_count": 1
+    },
+    {
+      "question": "Quels événements ont lieu en mai 2025 ?",
+      "category": "temporal_month",
+      "answer": "Voici les événements qui ont lieu en **mai 2025** :\n\n---\n\n### 🚴 **Vélo-Cité partout dans Bordeaux...**\n**Lieu** : Bordeaux, Nouvelle-Aquitaine\n**Date** : 1er mai - 2 juin 2025\n**Description** : Une initiative pour promouvoir le vélo sous toutes ses formes à Bordeaux.\n🔗 [En savoir plus](https://openagenda.com/maiavelo/events/velo-cite-partout-dans-bordeaux)\n\n---\n\n### 🚴 **Mai à vélo 2025**\n**Lieu** : Labège, Occitanie\n**Date** : 1er - 31 mai 2025\n**Description** : Un défi communautaire pour parcourir le plus de kilomètres à vélo en mai. Retrouvez les classements sur [ce lien](https://challenge-maiavelo.geovelo.fr/).\n🔗 [En savoir plus](https://openagenda.com/maiavelo/events/mai-a-velo-2025-3765093)\n\n---\n### 🚴 **Fête du vélo 2025 sur les 7 Vallées**\n**Lieu** : Beaurainville, Hauts-de-France\n**Date** : Samedi 24 mai 2025, 13h00\n**Description** : Une journée dédiée aux deux-roues avec des animations pour toute la famille, des essais de VAE, une chasse aux trésors, des randonnées cyclos, et un concert rock pour clôturer l'événement.\n🔗 [En savoir plus](https://openagenda.com/maiavelo/events/fete-du-velo-2025-sur-les-7-vallees)\n\n---\n### 🚴 **Merveilles du Quercy**\n**Lieu** : Gramat, Occitanie\n**Date** : 17 et 18 mai 2025\n**Description** : Un circuit route de 20 km et un circuit VTT de 21 km au départ du Grand Couvent à Gramat. **Le casque est obligatoire** !\n🔗 [En savoir plus](https://openagenda.com/maiavelo/events/merveilles-du-quercy)\n\n---\nSi tu cherches un événement en particulier ou une région précise, n'hésite pas à me le dire ! 😊🚴‍♂️",
+      "ground_truth": "Événements programmés en mai 2025",
+      "num_docs": 8,
+      "top_score": 0.8099657,
+      "retry_count": 1
+    },
+    {
+      "question": "Y a-t-il des événements ce week-end à Lille ?",
+      "category": "temporal_weekend",
+      "answer": "Oh, dommage ! Malheureusement, **aucun événement** ne correspond à ce week-end (6 et 7 avril 2026) dans les propositions disponibles pour Lille. 😢\n\nMais ne t’inquiète pas, il y a plein d’autres moments magiques à venir dans la ville ! Si tu veux, je peux te suggérer des événements à venir dans les prochaines semaines. 😊\n\nN’hésite pas à me redemander plus tard !",
+      "ground_truth": "Événements du week-end à Lille",
+      "num_docs": 8,
+      "top_score": 0.77601063,
+      "retry_count": 1
+    },
+    {
+      "question": "Visites guidées de musées à Paris",
+      "category": "guided_visits",
+      "answer": "Voici les visites guidées de musées à Paris disponibles dans le contexte :\n\n---\n\n### **1. Visites guidées : Les salons du gouverneur militaire de Paris**\n📍 **Lieu** : Hôtel des Invalides - Musée de l'armée, 129 rue de Grenelle, 75007 Paris\n📅 **Dates** : 20 et 21 septembre 2025 (déjà passé par rapport au 04/04/2026)\n⏰ **Horaires** : Samedi et dimanche à 11h, 13h, 14h, 15h, 16h et 17h\n🎟 **Conditions** :\n- Tout public à partir de 8 ans (durée : 60 min.)\n- Réservations en ligne du 03 au 15/09/25 (complètes)\n- Lieu de rendez-vous : tente d’accueil du Musée située devant la façade nord des Invalides\n\n---\n\n### **2. Visite guidée des appartements de la Duchesse**\n📍 **Lieu** : Hôtel de Sully, 62 rue Saint-Antoine, 75004 Paris\n📅 **Dates** : 20 et 21 septembre 2025 (déjà passé par rapport au 04/04/2026)\n🎟 **Conditions** :\n- Visite commentée de l’histoire de l’hôtel particulier et de ses appartements\n- Gratuit (pas de réservation mentionnée dans le contexte)\n\n---\n\n### **3. Visite guidée du siège de l'Ordre national des pharmaciens**\n📍 **Lieu** : Siège de l'ordre national des pharmaciens, 4-6 avenue Ruysdaël, 75008 Paris\n📅 **Dates** : 20 et 21 septembre 2025 (déjà passé par rapport au 04/04/2026)\n⏰ **Horaires** : Non précisés (à vérifier)\n🎟 **Conditions** :\n- Gratuit\n- 15 places maximum par créneau de visite\n\n---\n\nSi vous cherchez des visites guidées **à venir**, il n’y en a malheureusement pas dans le contexte fourni pour la période après le 04/04/2026. N’hésitez pas à consulter les sites des musées pour des événements futurs ! 😊",
+      "ground_truth": "Visites guidées dans les musées parisiens",
+      "num_docs": 8,
+      "top_score": 0.7962359,
+      "retry_count": 0
+    },
+    {
+      "question": "Où voir de la danse contemporaine en Île-de-France ?",
+      "category": "dance",
+      "answer": "Voici une sélection d'événements de danse contemporaine à ne pas manquer en Île-de-France :\n\n---\n\n**💃 SOEURS – Cie NOUVELLE LUNE**\n📍 **Espace Rive Gauche** – 2 rue des petits prés, 95630 Mériel (Val-d'Oise)\n📅 **Vendredi 10 avril 2026 à 20h30**\n🎟 **Payant** – Réservation en ligne conseillée\n🔗 [En savoir plus](https://openagenda.com/saison-culturelle-2025-2026-meriel/events/soeurs-cie-nouvelle-lune)\n\n*Un spectacle vibrant qui explore les liens familiaux à travers la danse et le théâtre, avec une mise en scène de Clémence Audas et des interprètes talentueuses.*\n\n---\n\n**🌟 Gisèle**\n📍 **Théâtre-Cinéma** – Place du 8 mai 1945, 78330 Fontenay-le-Fleury (Yvelines)\n📅 **Vendredi 11 avril 2025 à 20h30** *(Déjà passé, mais à surveiller pour une reprise !)*\n🎟 **Plein tarif : 15 €** | **Tarifs réduits** (étudiants, demandeurs d’emploi, minima sociaux : 10 €) | **Moins de 18 ans : 5 €**\n🔗 [En savoir plus](https://openagenda.com/theatre-cinema/events/une-farouche-liberte)\n\n*Un ballet classique romantique revisité par l’Atelier Chorégraphique de Sophie Ponthier, où l’amour transcende la mort.*\n\n---\n💡 **Conseil** : Si vous cherchez d’autres dates ou des spectacles similaires, je vous recommande de consulter les programmations des théâtres et centres culturels d’Île-de-France (comme le Théâtre de la Ville, le Centquatre-Paris, ou la MC93 Bobigny) pour des créations contemporaines variées.\n\nBonne exploration de la danse ! 🩰✨",
+      "ground_truth": "Spectacles de danse contemporaine en Île-de-France",
+      "num_docs": 8,
+      "top_score": 0.7663938,
+      "retry_count": 0
+    },
+    {
+      "question": "Ateliers de cuisine pour enfants",
+      "category": "cooking_kids",
+      "answer": "D'après les événements disponibles, voici un atelier culinaire qui pourrait vous intéresser :\n\n---\n\n**Atelier culinaire hivernal**\n📍 **Lieu** : Médiathèque La Grande Nouvelle, 8 rue Saint-Denis, 61600 LA FERTÉ-MACÉ (Orne, Normandie)\n📅 **Date** : Samedi 14 mars 2026, 10h00\n🎯 **Public** : Couple adultes + enfant de plus de 12 ans (10 places disponibles)\n💰 **Conditions** : Gratuit sur réservation (jauge limitée)\n🔗 **Lien** : [Plus d'infos et inscription](https://openagenda.com/cpie-collines-normandes-agenda/events/atelier-culinaire-hivernal)\n\n*Un atelier familial pour éveiller les papilles et découvrir la nutrition en cuisine !*\n\n---\n\nAucun autre atelier culinaire pour enfants n'est répertorié dans les événements proposés. Si vous cherchez une activité pour des enfants plus jeunes, je peux vous suggérer d'autres types d'ateliers créatifs ou artistiques ! 😊",
+      "ground_truth": "Ateliers culinaires pour le jeune public",
+      "num_docs": 8,
+      "top_score": 0.73819906,
+      "retry_count": 0
+    },
+    {
+      "question": "Concerts de musique classique dans le Grand Est",
+      "category": "classical_region",
+      "answer": "Voici les concerts de musique classique dans le Grand Est que j’ai trouvés pour toi :\n\n---\n\n### **1. Concert d'orgue classé au titre des monuments historiques**\n📍 **Lieu** : Église Saint-Maximin, Thionville (Moselle)\n📅 **Date** : Dimanche 21 septembre 2025 à 16h00\n🎶 **Description** : Un concert d’orgue dirigé par Soraya Saïd, avec une découverte du buffet d’orgue possible après le concert jusqu’à 18h15.\n🔗 **Lien** : [Plus d’infos](https://openagenda.com/culture/events/concert-dorgue-5049023)\n\n---\n\n### **2. Musique et échanges autour du baroque**\n📍 **Lieu** : Église Saint-Martin, Frolois (Meurthe-et-Moselle)\n📅 **Date** : Samedi 20 septembre 2025 à 16h30\n🎶 **Description** : Un trio insolite de hautbois et de violoncelle interprétant des morceaux d’Albinoni et Bach, suivi d’un moment convivial d’échanges.\n🔗 **Lien** : [Plus d’infos](https://openagenda.com/culture/events/musique-et-echanges-autour-du-baroque)\n\n---\n\n### **3. Concert Fugue Éphémère à Dommartin-le-Franc**\n📍 **Lieu** : Metallurgic Park, Dommartin-le-Franc (Haute-Marne)\n📅 **Date** : Samedi 20 septembre 2025 à 15h30\n🎶 **Description** : Un chœur romantique français (Saint-Saëns, Duruflé, Bonis, Chaminade) dirigé par Anne-Sophie Duprels, dans le cadre des Journées européennes du patrimoine.\n🎟 **Conditions** : Gratuit, entrée libre\n🔗 **Lien** : [Plus d’infos](https://openagenda.com/culture/events/concert-fugue-ephemere-a-dommartin-le-franc)\n\n---\n### **4. Musique vocale française (XIXe et XXe siècles)**\n📍 **Lieu** : Église Notre-Dame-en-son-Assomption, Bourdons-sur-Rognon (Haute-Marne)\n📅 **Date** : Dimanche 21 septembre 2025 à 15h00\n🎶 **Description** : L’ensemble Fugue Éphémère met à l’honneur des mélodies, airs et chœurs du répertoire vocal français, sous la direction d’Anne-Sophie Duprels.\n🔗 **Lien** : [Plus d’infos](https://openagenda.com/culture/events/musique-vocale-francaises-xixe-et-xxe-siecles)\n\n---\n### **5. Visite de l’Hôtel d’Alsace et concert**\n📍 **Lieu** : Hôtel d’Alsace, Colmar (Haut-Rhin)\n📅 **Date** : Samedi 20 septembre 2025 (visites à 9h00 ou 13h30, concert à 17h00)\n🎶 **Description** : Visite guidée d’un bâtiment administratif exceptionnel suivie d’un concert de l’école de musique de Colmar.\n🎟 **Conditions** : Inscription obligatoire par mail (préciser créneau, nombre de personnes et identité).\n🔗 **Lien** : [Plus d’infos](https://openagenda.com/culture/events/visite-de-lhotel-dalsace-concert-collectivite-europeenne-dalsace)\n\n---\nTous ces événements sont **passés** par rapport à la date du jour (04/04/2026), mais ils pourraient inspirer tes futures sorties musicales ! 😊\nSi tu cherches des événements à venir, je te conseille de consulter régulièrement les programmations des salles de concert ou des associations locales. Bonne écoute ! 🎻🎼",
+      "ground_truth": "Concerts classiques dans la région Grand Est",
+      "num_docs": 8,
+      "top_score": 0.7886368,
+      "retry_count": 0
+    },
+    {
+      "question": "Marchés de Noël en Alsace",
+      "category": "christmas_market",
+      "answer": "D'après les événements fournis dans le contexte, je n'ai pas d'informations sur les **marchés de Noël en Alsace** pour la période actuelle ou à venir. 😊\n\nSi vous souhaitez découvrir des événements festifs en Alsace, je peux vous proposer d'autres activités comme :\n- **Contes et Légendes d'Automne** à l'Écomusée d'Alsace (du 3 au 5 octobre 2025)\n- **Balade contée entre ruelles et maisons à colombages** à Barr (20 septembre 2025)\n- **City-tour féministe** à Strasbourg (20-21 septembre 2025)\n\nN'hésitez pas à me demander d'autres suggestions ! 🎄✨",
+      "ground_truth": "Marchés de Noël dans les villes alsaciennes du Grand Est",
+      "num_docs": 8,
+      "top_score": 0.74951804,
+      "retry_count": 1
+    },
+    {
+      "question": "Événements de surf à Biarritz",
+      "category": "niche_sport",
+      "answer": "D'après les événements disponibles dans le contexte, je n'ai pas trouvé d'événements spécifiques dédiés au surf à Biarritz pour la date du jour (04/04/2026).\n\nSi tu cherches des activités liées à la mer ou à la culture locale, je peux te proposer les événements suivants :\n\n---\n\n**🍰 Le Gâteau du Président**\n📍 **Le Royal**, 8, av. Foch, Biarritz (Pyrénées-Atlantiques)\n📅 **Lundi 2 février 2026** (passé par rapport à aujourd'hui)\n🎟 **Gratuit** (dans la limite des places disponibles)\n🎬 **Projection** du film *Le Gâteau du Président* de Hasan Hadi, suivie d'une conférence sur l'Histoire dans le cadre d'**UNIPOP**.\n\n🔗 [Plus d'infos](https://openagenda.com/scare/events/le-gateau-du-president-6341213)\n\n---\n\nN'hésite pas à me demander d'autres suggestions ou à vérifier plus tard pour de nouveaux événements ! 🌊✨",
+      "ground_truth": "Événements sportifs ou liés au surf à Biarritz",
+      "num_docs": 2,
+      "top_score": 0.7675655,
+      "retry_count": 1
+    },
+    {
+      "question": "Y a-t-il des événements en Corse ?",
+      "category": "small_region",
+      "answer": "Oh, que oui ! La Corse regorge d'événements passionnants en ce moment. Voici ce qui est prévu prochainement :\n\n---\n\n### **🌿 IA et tourisme : état du marché et panorama produits**\n📍 **Où ?** Tiers lieu à Vela AVVIA Port Toga (2ème étage, espace conférence), Port Toga, Ville-di-Pietrabugno (Haute-Corse)\n📅 **Quand ?** **Jeudi 9 avril 2026** à 13h30\n🎟 **Conditions :** Entrée libre\n🔗 [Plus d'infos](https://openagenda.com/francenum/events/ia-et-tourisme-etat-du-marche-et-panorama-produits)\n\n---\n\n### **🍇 Les viticulteurs en séminaire en Corse**\n📍 **Où ?** Chambre d'agriculture de région Corse, Vescovato (Haute-Corse)\n📅 **Quand ?** **9 et 10 avril 2026** (séminaire sur 2 jours)\n🎟 **Conditions :** Événement privé (réservé aux professionnels)\n🔗 [Plus d'infos](https://openagenda.com/toutes-les-chambres-agriculture-agregees/events/les-viticulteurs-en-seminaire-en-corse)\n\n---\nSi tu cherches d'autres types d'événements (culturels, sportifs, gastronomiques), n'hésite pas à préciser ! 😊",
+      "ground_truth": "Événements culturels en Corse",
+      "num_docs": 8,
+      "top_score": 0.7685993,
+      "retry_count": 0
+    },
+    {
+      "question": "Opéra à Paris ou Versailles",
+      "category": "opera",
+      "answer": "Voici les opéras disponibles à Paris ou Versailles selon les événements répertoriés :\n\n---\n\n### **1. LES TALENS LYRIQUES - \"Monteverdi et Cavalli : deux Vénitiens à Naples\"**\n📍 **Lieu** : Salle Cortot, 78 rue Cardinet, 75017 Paris\n📅 **Date** : **Samedi 8 novembre 2025, 20h00**\n🎭 **Description** : Concert commenté avec des œuvres de Monteverdi, Falconieri et Cavalli, précédé d'une Masterclass publique à 18h30.\n👥 **Public** : Tous âges (jusqu'à 99 ans)\n🔗 [Plus d'infos](https://openagenda.com/culture/events/monteverdi-et-cavalli-deux-venitiens-a-naples)\n\n---\n\n### **2. LES TALENS LYRIQUES - Cadmus et Hermione, Lully**\n📍 **Lieu** : Philharmonie de Paris, 221 avenue Jean-Jaurès, 75019 Paris\n📅 **Date** : **Dimanche 25 janvier 2026, 18h00**\n🎭 **Description** : Tragédie lyrique en version de concert, co-production avec la Philharmonie de Paris et le Centre de musique baroque de Versailles.\n👥 **Public** : Tous âges (jusqu'à 99 ans)\n🔗 [Plus d'infos](https://openagenda.com/culture/events/cadmus-et-hermione-lully)\n\n---\n💡 *Aucun opéra n'est prévu à Versailles dans les événements listés.*\n\nSi vous souhaitez des suggestions plus larges (hors opéra), n'hésitez pas à demander ! 😊",
+      "ground_truth": "Représentations d'opéra à Paris ou Versailles",
+      "num_docs": 8,
+      "top_score": 0.7726484,
+      "retry_count": 1
+    },
+    {
+      "question": "Je cherche des événements gratuits",
+      "category": "free_events",
+      "answer": "Voici une sélection d'événements **gratuits** qui pourraient vous intéresser en Île-de-France et ailleurs :\n\n---\n\n### **🎭 Culture Autrement - Cyril Fragniere - L'Échappée**\n- **Lieu** : Mairie du 11ème arrondissement, 12 place Léon-Blum, 75011 Paris\n- **Date** : **Dimanche 31 août 2025, 17h00**\n- **Conditions** : **Gratuit** (sans réservation mentionnée)\n- **Public** : Tout public\n- **Lien** : [En savoir plus](https://openagenda.com/eteculturel/events/culture-autrement-cyril-fragniere-lechappee-et-les-faire-ailleurs)\n\n---\n\n### **📚 L’Été culturel 2025 dans les bibliothèques d'Île-de-France : Le Charivari des animaux**\n- **Lieu** :\n  - **Médiathèque Maguerite Yourcenar**, 1 rue Neuve, 77176 Nandy (Seine-et-Marne)\n  - **Médiathèque de Suresnes**, 5 Rue Ledru-Rollin, 92150 Suresnes (Hauts-de-Seine)\n- **Dates** : **Du 22 juillet au 30 août 2025**\n- **Conditions** : **Gratuit** (expositions, ateliers et parades de lectures)\n- **Public** : Tout public (activités adaptées aux enfants)\n- **Liens** :\n  - [Nandy](https://openagenda.com/eteculturel/events/lete-culturel-2025-dans-les-bibliotheques-dile-de-france-le-charivari-des-animaux-3117187)\n  - [Suresnes](https://openagenda.com/eteculturel/events/lete-culturel-2025-dans-les-bibliotheques-dile-de-france-le-charivari-des-animaux-2579915)\n\n---\n### **🎶 Harmonie spirituelle au cœur des jardins de la Grande Mosquée de Paris**\n- **Lieu** : Grande Mosquée de Paris, 2 bis Place du Puits de l'Ermite, 75005 Paris\n- **Date** : **Samedi 21 juin 2025, 19h00**\n- **Conditions** : **Gratuit** (entrée libre)\n- **Public** : Tout public\n- **Lien** : [En savoir plus](https://openagenda.com/culture/events/harmonie-spirituelle-au-coeur-des-jardins-de-la-grande-mosquee-de-paris)\n\n---\n### **🎄 Les vacances numériques de décembre 2025**\n- **Lieu** : Cité des sciences et de l'Industrie, 30 avenue Corentin Cariou, 75019 Paris\n- **Dates** : **Du 20 décembre 2025 au 4 janvier 2026**\n- **Conditions** : **Gratuit** (dans la limite des places disponibles)\n- **Public** : À partir de **9 ans**\n- **Lien** : [En savoir plus](https://openagenda.com/echosciences/events/les-vacances-numeriques-de-decembre-2025)\n\n---\n### **📸 Exposition photo et Table ronde sur Haïti (Bordeaux)**\n- **Lieu** : Bordeaux (lieu précis non précisé dans les données)\n- **Date** : **2 décembre 2025** (date exacte non précisée)\n- **Conditions** : **Gratuit** (sur inscription)\n- **Public** : À partir de **16 ans**\n- **Lien** : [En savoir plus](https://openagenda.com/ville-de-bordeaux/events/bsruhiidvfludrcdgydziejnpmmmndvypegrnvvynznicgksiuizqcebjplcdyjjifbmohelojdquhqstsmyetibtuvkcnimjbunfufzvtllyghrlckqnj)\n\n---\n### **Événements passés (pour information)**\n- **🎬 Cinéconcert : Charlot Symphonique** (21 juin 2025) → **Déjà passé**.\n- **🎵 Concert JM France - L'appel du Clairon Éternel** (28 août 2025) → **Déjà passé**.\n\n---\nN’hésitez pas à",
+      "ground_truth": "Événements gratuits dans toute la France",
+      "num_docs": 8,
+      "top_score": 0.75667477,
+      "retry_count": 0
+    },
+    {
+      "question": "Événements pour seniors",
+      "category": "seniors",
+      "answer": "Voici une sélection d'événements spécialement conçus pour les seniors en France. Malheureusement, aucun événement n'est prévu pour la date du jour (04/04/2026) ou dans un avenir proche. Voici les prochaines dates disponibles :\n\n---\n\n### **🎬 Ciné seniors**\n**Lieu** : Théâtre Nouvelle-France (TNF), 9, rue Pottier, Le Chesnay-Rocquencourt (Yvelines)\n**Date** : *Passé* (26 février 2026)\n**Conditions** : Sur inscription\n**Lien** : [En savoir plus](https://openagenda.com/le-chesnay-rocquencourt/events/cine-seniors-6845760)\n\n---\n\n### **🍽️ Atelier \"Alimentation\"**\n**Lieu** : Maison des Seniors, 12 rue des petites maisons, Limoges (Haute-Vienne)\n**Date** : *Passé* (22 mai 2025)\n**Conditions** : Gratuit (pour les 60 ans et plus)\n**Lien** : [En savoir plus](https://openagenda.com/maison-des-seniors-limoges/events/atelier-alimentation)\n\n---\n\n### **🚐 La Caravane du Sport Seniors**\n**Lieu** : La Rambla, entre Le Triangle et la mairie de quartier, Boulevard de Yougoslavie, Rennes (Ille-et-Vilaine)\n**Date** : *Passé* (23 juillet 2025)\n**Conditions** : Inscription gratuite sur place\n**Lien** : [En savoir plus](https://openagenda.com/ete-rennes/events/la-caravane-du-sport-seniors-6103058)\n\n---\n\n### **🎭 Culture Autrement - Cyril Fragniere**\n**Lieu** : Mairie du 11ème arrondissement, 12 place Léon-Blum, Paris (Paris)\n**Date** : *Passé* (31 août 2025)\n**Conditions** : Accès libre\n**Lien** : [En savoir plus](https://openagenda.com/eteculturel/events/culture-autrement-cyril-fragniere-lechappee-et-les-faire-ailleurs)\n\n---\n\n### **🤝 Vivons Vieux, Vivons Heureux à Caen**\n**Lieu** : MoHo, 16 bis Quai Amiral Hamelin, Caen (Calvados)\n**Date** : *Passé* (29 avril 2025)\n**Conditions** : Entrée gratuite sur inscription\n**Lien** : [En savoir plus](https://openagenda.com/eteculturel/events/vivons-vieux-vivons-heureux-a-caen)\n\n---\nSi vous souhaitez être informé·e des prochains événements pour seniors, je vous conseille de consulter régulièrement les sites des mairies, des associations locales ou des plateformes comme [OpenAgenda](https://openagenda.com). 😊\n\nN’hésitez pas à me demander si vous souhaitez des informations sur d’autres types d’événements !",
+      "ground_truth": "Événements adaptés aux personnes âgées",
+      "num_docs": 8,
+      "top_score": 0.78830624,
+      "retry_count": 0
+    },
+    {
+      "question": "Concert gratuit en plein air à Toulouse cet été",
+      "category": "multi_criteria",
+      "answer": "D'après les événements disponibles dans le contexte, je n'ai pas trouvé de **concert gratuit en plein air à Toulouse cet été** (juin, juillet, août 2025) qui corresponde à votre demande.\n\nCependant, voici quelques suggestions d'événements culturels gratuits à Toulouse qui pourraient vous intéresser :\n\n### **Événements gratuits à Toulouse (2025) :**\n1. **Fauteuils d'orchestre** 🎶\n   - **Lieu** : Auditorium Saint-Pierre des Cuisines, Toulouse\n   - **Date** : Mardi 24 juin 2025, 19h00\n   - **Conditions** : Entrée libre dans la limite des places disponibles\n   - **Lien** : [Fauteuils d'orchestre](https://openagenda.com/conservatoire-de-toulouse/events/fauteuils-dorchestre-4768045)\n\n2. **La Nuit des étoiles 2025** 🌟\n   - **Lieu** : Cité de l'espace, Toulouse\n   - **Date** : Vendredi 1er août 2025, 20h00\n   - **Conditions** : Entrée gratuite sur inscription\n   - **Lien** : [La Nuit des étoiles](https://openagenda.com/aplf-planetariums/events/la-nuit-des-etoiles-2025)\n\nSi vous cherchez spécifiquement un **concert en plein air**, je vous conseille de consulter les programmations estivales des parcs et places publiques de Toulouse (comme le Jardin des Plantes ou la Prairie des Filtres), qui organisent souvent des événements gratuits en été.\n\nBonne exploration culturelle ! 🎵✨",
+      "ground_truth": "Concerts gratuits en plein air à Toulouse",
+      "num_docs": 8,
+      "top_score": 0.753154,
+      "retry_count": 1
+    },
+    {
+      "question": "Que recommandes-tu pour un week-end culturel à Strasbourg ?",
+      "category": "recommendation",
+      "answer": "Oh, quelle belle idée de découvrir Strasbourg sous un angle culturel ce week-end ! 🎭✨ Voici mes **top recommandations** pour un week-end inoubliable, avec des événements variés pour tous les goûts :\n\n---\n\n### 🌟 **Pour les passionnés d’Histoire et d’architecture**\n**1. Ouverture exceptionnelle du palais du Rhin**\n📍 *Palais du Rhin - 2 place de la République*\n📅 **20 et 21 septembre 2025**\n🎟 **Gratuit, sans réservation** (derniers accès : samedi 16h30, dimanche 17h30)\n🔍 *Découvrez les plus belles salles de l’ancien palais impérial, avec des visites guidées et des livrets en plusieurs langues !*\n👉 *Idéal pour les familles (livret jeune public disponible).*\n\n**2. Visites extérieures de l’Opéra de Strasbourg**\n📍 *Opéra national du Rhin - 19 place Broglie*\n📅 **Samedi 20 septembre 2025** (12h30, 14h45, 16h15, 17h15)\n🎟 **À partir de 12 ans**\n🎭 *Accès inédit à la terrasse des Muses pour admirer la façade et l’histoire de l’Opéra !*\n\n---\n\n### 🌿 **Pour une touche artistique et insolite**\n**3. Atelier de photographie : nature morte en sténopé**\n📍 *Archives de la Ville et de l'Eurométropole - 32 avenue du Rhin*\n📅 **20 et 21 septembre 2025**\n🎟 **Places limitées (10 personnes)**\n📸 *Initiez-vous à la photo sténopé avec une composition inspirée de l’univers culinaire !*\n👉 *Parfait pour les amateurs de créativité.*\n\n**4. Ouverture de la salle de conservation des dessins d’architecture de la cathédrale**\n📍 *Musée de l'Œuvre Notre-Dame - 3 place du Château*\n📅 **20 et 21 septembre 2025**\n🎟 **Gratuit sans réservation**\n🏛 *Découvrez les projets originaux de la façade de la cathédrale !*\n\n---\n### 🚶 **Pour une balade engagée et féministe**\n**5. City-tour féministe : à la découverte des femmes alsaciennes**\n📍 *Manufacture des Tabacs - 7 rue de la Krutenau*\n📅 **20 et 21 septembre 2025** (tours à 10h et 14h30)\n🎟 **Gratuit, ouvert à tous**\n👩 *Explorez Strasbourg à travers l’histoire de 5 femmes alsaciennes marquantes !*\n👉 *Un parcours militant et passionnant.*\n\n---\n### 🎯 **Pour les explorateurs en herbe**\n**6. Jeu de piste \"Mission Patrimoine Mondial\"**\n📍 *Le 5e Lieu - 5 place du Château*\n📅 **20 et 21 septembre 2025**\n🎟 **Dès 8 ans**\n🏛 *Découvrez Strasbourg, classée à l’UNESCO, en résolvant des énigmes architecturales !*\n\n---\n### 💡 **Mon coup de cœur**\nSi vous ne deviez en choisir qu’un, je vous conseille le **City-tour féministe** pour son côté engagé et original, ou le **palais du Rhin** pour son côté majestueux et accessible !\n\n---\n📌 *Tous ces événements ont lieu ce week-end (20-21 septembre 2025), alors dépêchez-vous de réserver si nécessaire !*\n🔗 *Pour plus de détails, consultez les liens des événements.*\n\nBon week-end culturel à Strasbourg ! 🎉🇫🇷",
+      "ground_truth": "Événements culturels variés à Strasbourg",
+      "num_docs": 8,
+      "top_score": 0.7642987,
+      "retry_count": 0
+    },
+    {
+      "question": "Quels événements sont accessibles aux personnes handicapées ?",
+      "category": "accessibility",
+      "answer": "Voici une sélection d'événements **accessibles aux personnes en situation de handicap** parmi ceux proposés dans le contexte. Je me suis concentrée sur ceux qui mentionnent explicitement l'accessibilité, l'inclusion ou des dispositifs adaptés :\n\n---\n\n### 🎉 **Événements accessibles**\n\n#### **1. Campus Louis Braille**\n📍 **Lieu** : Institut National des Jeunes Aveugles, 56 Boulevard des Invalides, 75007 Paris\n📅 **Date** : **Samedi 20 septembre 2025, 10h00**\n🔹 **Accessibilité** :\n- **Visite libre** avec des solutions innovantes comme **Virtuoz** (plans tactiles et vocaux) et **Déri** (dispositif tactile pour documents en relief).\n- Adapté aux **personnes malvoyantes ou aveugles**.\n🔗 **Lien** : [En savoir plus](https://openagenda.com/culture/events/la-discapacidad-visual-y-su-patrimonio-a-traves-del-tiempo-5414467)\n\n---\n\n#### **2. Week-end dédié à l'accessibilité à la Micro Folie**\n📍 **Lieu** : Maison Folie Moulins, 47/49 rue d'Arras, Lille\n📅 **Dates** : **Samedi 9 et dimanche 10 mai 2026** (14h30–17h)\n🔹 **Accessibilité** :\n- **Orgue sensoriel** adapté aux personnes en situation de handicap.\n- **Instrumentarium** conçu pour une exploration sonore inclusive.\n- **Public** : À partir de 5 ans jusqu'à 99 ans.\n- **Inscription requise**.\n🔗 **Lien** : [En savoir plus](https://openagenda.com/planlibre/events/week-end-dedie-a-laccessibilite-a-la-micro-folie)\n\n---\n\n#### **3. Café Débat – Handicap & Différence**\n📍 **Lieu** : Bar Le Portland, 34 rue du Port, Le Mans\n📅 **Date** : **Mardi 16 septembre 2025, 18h00–20h**\n🔹 **Accessibilité** :\n- **Entrée libre** et **consommation conseillée**.\n- **Thème** : Changement du regard sur le handicap et la différence.\n- **Ouvert à toutes et tous** (bienveillance et inclusion).\n🔗 **Lien** : [En savoir plus](https://openagenda.com/agenda-les-etincelles-72/events/cafe-debat-handicap-and-difference)\n\n---\n\n### 📌 **À noter**\n- Les événements **1 et 2** sont **spécifiquement conçus pour l'accessibilité** (visuelle, sensorielle ou cognitive).\n- Le **Café Débat** est un espace d'échange **ouvert et inclusif**, idéal pour discuter des enjeux du handicap.\n\n---\nSi tu cherches un type d'accessibilité en particulier (mobilité, visuelle, auditive, etc.), n'hésite pas à me le préciser pour affiner les suggestions ! 😊",
+      "ground_truth": "Événements avec accessibilité PMR",
+      "num_docs": 8,
+      "top_score": 0.7792878,
+      "retry_count": 0
+    },
+    {
+      "question": "Spectacle de magie ou cirque pour enfants en Île-de-France",
+      "category": "magic_circus",
+      "answer": "Voici un événement qui pourrait vous plaire :\n\n### **Terrain de Cirque**\n🎪 **Spectacle de cirque pour enfants et familles**\n📍 **Lieu** : Espace Jean-Carmet, Place Gaston-Couté, 91150 Étampes (Essonne)\n📅 **Date** : **Vendredi 18 juillet 2025, à 14h30**\n🎟 **Conditions** :\n- **Espace \"Cirque en Famille\"** dès 4 ans\n- **Espace acrobatique** dès 12 ans\n- **Espace scénique** pour le grand spectacle du soir\n- **Gratuit** (dans la limite des places disponibles)\n🔗 **Lien** : [Terrain de Cirque](https://openagenda.com/eteculturel/events/terrain-de-cirque-6013370)\n\nUn moment ludique et magique pour petits et grands ! 🎪✨\n\n*(Si vous cherchez un autre type de spectacle, n'hésitez pas à préciser !)*",
+      "ground_truth": "Spectacles de magie ou cirque pour jeune public en Île-de-France",
+      "num_docs": 8,
+      "top_score": 0.76779866,
+      "retry_count": 1
+    },
+    {
+      "question": "Where can I see street art exhibitions in France?",
+      "category": "en_street_art",
+      "answer": "Here are the street art-related events happening in France that match your request:\n\n🎨 **Déambulation poétique à la découverte du street art avec Florence Vanoli**\n📍 **Location:** Quartier Saint-Michel, 33000 Bordeaux, Bordeaux (Gironde) — Nouvelle-Aquitaine\n📅 **Date:** Saturday, September 20, 2025, at 5:00 PM\n🎟 **Conditions:** Free entry. Meet at 5:00 PM at Place Meynard (alias Saint-Michel) in front of the \"Street Art Poem\" poster by Florence Vanoli. Duration: 1 hour.\n🔗 [More info](https://openagenda.com/jep-2025-nouvelle-aquitaine/events/deambulation-poetique-a-la-decouverte-du-street-art-avec-florence-vanoli)\n\n---\nUnfortunately, none of the other events in the provided context specifically focus on **street art exhibitions**. The remaining events are centered around general art exhibitions, paintings, or other artistic themes.\n\nWould you like me to check for other types of art events or refine the search further? 😊",
+      "ground_truth": "Street art exhibitions and urban art events in France",
+      "num_docs": 8,
+      "top_score": 0.749315,
+      "retry_count": 0
+    }
+  ]
+}
