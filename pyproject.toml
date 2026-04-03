@@ -11,6 +11,7 @@ dependencies = [
     "langchain-google-genai>=4.2.1",
     "langchain-mistralai>=1.1.2",
     "langgraph>=1.1.5",
+    "mistralai==1.6.0",
     "pandas>=3.0.2",
     "python-dotenv>=1.2.2",
     "qdrant-client>=1.17.1",
