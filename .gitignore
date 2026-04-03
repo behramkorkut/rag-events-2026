@@ -1,10 +1,13 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+# Environment secrets
+.env
+.env.local
+.env.production
 
-# Virtual environments
-.venv
+# Data files (too large for git)
+data/*.json
+data/qdrant_storage/
+
+# OS files
+.DS_Store
+__pycache__/
+*.pyc
